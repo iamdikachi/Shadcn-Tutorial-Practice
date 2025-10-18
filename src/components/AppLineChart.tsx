@@ -2,7 +2,7 @@
 
 import React from "react";
 
-import { ChartContainer, ChartTooltip, ChartTooltipContent } from "./ui/chart";
+import { ChartConfig, ChartContainer, ChartTooltip, ChartTooltipContent } from "./ui/chart";
 
 import { CartesianGrid, Line, LineChart, XAxis, YAxis } from "recharts";
 
